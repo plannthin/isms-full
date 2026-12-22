@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ISMS-webapp</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <p class="eyebrow">ISO/IEC 27001:2022</p>
+      <h1>ISMS-webapp</h1>
+      <p>Kontroller, risici og Statement of Applicability samlet ét sted.</p>
+    </div>
+    <span class="badge">Skabelon – tilpas før brug</span>
+  </header>
+
+  <nav class="tabs" aria-label="Hovedvisninger">
+    <button class="tab active" data-view="dashboard">Oversigt</button>
+    <button class="tab" data-view="controls">Kontroller</button>
+    <button class="tab" data-view="risks">Risici</button>
+    <button class="tab" data-view="soa">SoA</button>
+  </nav>
+
+  <main>
+    <section id="view-dashboard" class="view">
+      <h2>Oversigt</h2>
+      <div id="summary-cards" class="card-grid"></div>
+      <div class="panel">
+        <h3>Høje og kritiske eksemplerisici</h3>
+        <div id="high-risk-list"></div>
+      </div>
+    </section>
+
+    <section id="view-controls" class="view" hidden>
+      <h2>Annex A-kontroller</h2>
+      <div class="filters">
+        <label>
+          Søg
+          <input id="control-search" type="search" placeholder="ID, titel, ejer eller krav">
+        </label>
+        <label>
+          Kategori
+          <select id="filter-category"><option value="">Alle</option></select>
+        </label>
+        <label>
+          Anvendelighed
+          <select id="filter-applicability">
+            <option value="">Alle</option>
+            <option value="Applicable">Applicable</option>
+            <option value="Conditional">Conditional</option>
+          </select>
+        </label>
+        <label>
+          Status
+          <select id="filter-status">
+            <option value="">Alle</option>
+            <option value="Ikke implementeret">Ikke implementeret</option>
+          </select>
+        </label>
+      </div>
+      <p id="control-count" class="muted"></p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>ID</th><th>Kontrol</th><th>Kategori</th><th>Anvendelighed</th><th>Status</th><th>Ejer</th></tr>
+          </thead>
+          <tbody id="controls-body"></tbody>
+        </table>
+      </div>
+      <aside id="control-detail" class="panel detail" hidden></aside>
+    </section>
+
+    <section id="view-risks" class="view" hidden>
+      <h2>Risici</h2>
+      <div id="risk-summary" class="card-grid"></div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>ID</th><th>Risiko</th><th>Iboende score</th><th>Niveau</th><th>Målscore</th><th>Risikoejer</th></tr>
+          </thead>
+          <tbody id="risks-body"></tbody>
+        </table>
+      </div>
+      <aside id="risk-detail" class="panel detail" hidden></aside>
+    </section>
+
+    <section id="view-soa" class="view" hidden>
+      <div class="section-heading">
+        <h2>Statement of Applicability</h2>
+        <div class="actions">
+          <button id="download-soa" type="button">Download SoA CSV</button>
+          <button id="print-soa" type="button" class="secondary">Print</button>
+        </div>
+      </div>
+      <p class="muted">Beslutninger er afventende og skal godkendes af ledelsen.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>ID</th><th>Anvendelighed</th><th>Beslutning</th><th>Implementering</th><th>Frist</th><th>Knyttede risici</th></tr>
+          </thead>
+          <tbody id="soa-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Data kommer fra repositoryets Annex A- og risikofiler. Eksempeldata skal erstattes med organisationens egne vurderinger.
+  </footer>
+
+  <noscript>Webappen kræver JavaScript.</noscript>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

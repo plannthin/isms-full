@@ -1,0 +1,2 @@
+asset_id,asset_name,owner_role,technical_owner,location,supplier,information_classification,business_process,dependencies,controls,review_date
+EX-ASSET-001,"Eksempel: Kundedatabase","Dataejer","Databaseansvarlig","Skyregion","Leverandør","Fortrolig","Kundeadministration","Identitet;Netværk","A.5.9;A.5.12;A.8.3",""
