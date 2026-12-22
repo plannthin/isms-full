@@ -21,6 +21,18 @@ Repositoryet indeholder en dokumentationspakke til etablering, drift og løbende
 - [Annex A – implementeringsvejledning](annex-a/implementation-guide.md)
 - [Skabeloner til registreringer](templates/)
 
+## Webapp
+
+Repositoryet indeholder en dependency-fri webapp med oversigt, søgbare Annex A-kontroller, risici og downloadbar SoA.
+
+```bash
+python3 webapp/build_data.py
+npm test
+npm start
+```
+
+`npm start` binder kun til `127.0.0.1:8080`. Se [webapp-dokumentationen](webapp/README.md) for detaljer.
+
 ## Annex A-kontrolfamilier
 
 | Familie | Antal |
@@ -38,7 +50,7 @@ Kontrol-ID'er og titler følger strukturen i ISO/IEC 27001:2022 Annex A og ISO/I
 1. Definér og godkend ISMS-scope.
 2. Identificér interessenter og relevante lovkrav.
 3. Gennemfør risikovurdering og fastsæt risikokriterier.
-4. Ud fyld og godkend Statement of Applicability.
+4. Udfyld og godkend Statement of Applicability.
 5. Implementér kontroller og tildel ejerskab.
 6. Gennemfør risikobehandling og dokumentér restrisiko.
 7. Uddan medarbejdere og etabér registreringer.
