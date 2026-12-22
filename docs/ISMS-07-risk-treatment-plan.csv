@@ -1,0 +1,9 @@
+action_id,risk_id,control_ids,action,action_type,owner_role,due_date,status,resources,dependencies,verification_method,residual_risk_acceptance
+PA-001,EX-001,"A.5.16;A.8.5","Indfør MFA for administrative konti og fjernadgang","Reducere","IAM-ansvarlig",,"Eksempel - erstattes","MFA-løsning","Leverandøronboarding","Test af MFA og adgangsgennemgang","Ikke godkendt"
+PA-002,EX-002,"A.8.13;A.8.14","Adskil og test gendanning af sikkerhedskopier","Reducere","IT-drift",,"Eksempel - erstattes","Backupplatform","Netværkssegmentering","Gendanningstest med målt RTO/RPO","Ikke godkendt"
+PA-003,EX-003,"A.5.23;A.5.30","Udarbejd exit-plan og kontinuitetsaftale","Reducere","Leverandøransvarlig",,"Eksempel - erstattes","Kontinuitetsplan","Leverandøraftale","Tabeltop-test og aftalegennemgang","Ikke godkendt"
+PA-004,EX-004,"A.5.14;A.8.12","Indfør DLP og obligatorisk modtagerkontrol","Reducere","Informationssikkerhed",,"Eksempel - erstattes","DLP-løsning","E-mail-integration","Test af blokering og logning","Ikke godkendt"
+PA-005,EX-005,"A.7.11;A.8.14","Test redundans for strøm og netværk","Reducere","Facilitetsansvarlig",,"Eksempel - erstattes","Redundant forsyning","Vedligeholdelsesvindue","Forsyningstest","Ikke godkendt"
+PA-006,EX-006,"A.8.8;A.8.32","Prioritér patching af internetvendte systemer","Reducere","Systemejer",,"Eksempel - erstattes","Patchvindue","Afhængighedstest","Sårbarhedsscan efter patch","Ikke godkendt"
+PA-007,EX-007,"A.8.28;A.8.32","Kræv kodegennemgang og test før release","Reducere","Udviklingsleder",,"Eksempel - erstattes","CI/CD-kontrol","Testmiljø","Release-gennemgang","Ikke godkendt"
+PA-008,EX-008,"A.5.11;A.7.10;A.8.24","Registrér og krypter flytbare medier","Reducere","Aktivejer",,"Eksempel - erstattes","Krypteringsværktøj","Medieinventar","Stikprøve og krypteringskontrol","Ikke godkendt"

@@ -1,0 +1,2 @@
+training_id,user_id,role,training_type,provider,completion_date,expiry_date,evidence,status
+EX-TRAIN-001,"Eksempel: bruger","Alle medarbejdere","Informationssikkerhed ved onboarding","Intern","","","Eksempel - udfyld dato og bevis","Planlagt"
